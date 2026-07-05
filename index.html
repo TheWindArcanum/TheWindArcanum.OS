@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<!-- Pixel/retro fonts for the ULTRAKILL look:
+     - Press Start 2P: true blocky pixel font, used for the title, headings, clock
+     - VT323: a chunky retro-terminal font, easier to read at body-text size -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+ <body>
+
+<div class="desktop"></div>
+
+  <div class="topbar">
+
+    <h1>TheWindArcanum.OS</h1>
+
+    <!-- FIX C: buttons + clock now live in their own row, stacked
+         below the h1 instead of sitting beside it -->
+    <div class="nav-row">
+
+        <button data-section="about-me">About Me</button>
+
+        <button data-section="goals">Goals</button>
+
+        <button data-section="projects">Projects</button>
+
+        <span id="timeElement"></span>
+
+    </div>
+
+  </div>
+
+<div class="card hidden" id="about-me">
+  <button class="close-btn" aria-label="Close">×</button>
+  <h2>About Me</h2>
+  <ul>
+    <li>I'm a student who wants to become an astronaut.</li>
+    <li>I play a lot of video games(Minecraft and Ultrakill are my favorites)</li>
+    <li>I play football too.</li>
+    <li>"One day I'll grow wings"</li>
+    <li>I'm a amateur photographer(I mainly take photos of clouds and the sky)</li>
+    <li>A link for my photography instagram is <a href="https://www.instagram.com/thewindarcanum/">here</a></li>
+  </ul>
+
+</div>
+
+<div class="card hidden" id="goals">
+  <button class="close-btn" aria-label="Close">×</button>
+  <h2>Goals</h2>
+  <ul>
+    <li>Get into a good college</li>
+    <li>Become an astronaut and go to space so I can reach the stars</li>
+  </ul>
+</div>
+
+<div class="card hidden" id="projects">
+  <button class="close-btn" aria-label="Close">×</button>
+  <h2>Projects</h2>
+  <ul>
+    <li>Currently balancing school, exams, football and this event</li>
+  </ul>
+</div>
+
+<!-- Script stays at the very end of body, so every element above
+     already exists in the page by the time it runs -->
+<script src="script.js"></script>
+
+ </body>
+
+</html>
