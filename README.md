@@ -16,5 +16,8 @@ https://thewindarcanum.github.io/TheWindArcanum.OS
 - CSS
 - JavaScript
 
+- Used AI for the code i had no clue existed and bug fixes
+- Ideas are all mine
+- 
 ## Author
 TheWindArcanum
